@@ -1,3 +1,5 @@
+# 2. Dozent: Pflege von Profil und Themenliste PP, BA, MA
+
 Als Lehrende/r am Campus GM möchte ich mich den Studierenden an einer zentralen Stelle, die eine substantielle Anzahl von Studierenden erreicht, mit meinem Lehr- und Forschungsprofil sowie meinen aktuellen Angeboten für Praxisprojekte (PP), Bachelor (BA)- und Masterarbeiten (MA) präsentieren, so dass meine Themen und Angebote einer möglichst großen Menge von Studierenden bekannt sind.
 
 ## Datensicherheit
