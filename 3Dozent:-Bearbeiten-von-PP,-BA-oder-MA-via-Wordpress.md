@@ -1,3 +1,5 @@
+# 3. Dozent: Bearbeiten von PP, BA oder MA via Wordpress
+
 **Hinweis**: Dieses Epic ist nicht Gegenstand des GP im SS19, sondern wird in einer Bachelorarbeit bearbeitet. Daher wird ab hier der Inhalt nicht mit Zenhub gepflegt. 
 
 Als Lehrende/r am Campus GM, der/die über eine vom ADV-Labor gehostete Wordpress-Homepage verfügt, möchte ich Praxisprojekte (PP), Bachelor (BA)- und Masterarbeiten (MA) über ein Wordpress-Plugin pflegen können, so dass diese sowohl auf meiner Wordpress-Homepage wie auch in der Projekt- und Themenbörse zugreifbar sind.
