@@ -1,3 +1,5 @@
+# 1. Studierender: Themensuche für PP, BA oder MA
+
 Als Studierende/r am Campus GM möchte ich an einer zentralen Stelle, die eine substantielle Anzahl der Lehrenden in GM erfasst, nach Themen für Praxisprojekte (PP), Bachelor (BA)- und Masterarbeiten (MA) suchen können, gefiltert nach Lehrenden, Studiengang und Modul (PP, BA, MA), so dass ich bei Interesse die Lehrenden kontaktieren kann und meine Themensuche einfacher und strukturierter verläuft.
 
 ## 1.1: Landing Page für Studierende
