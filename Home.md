@@ -1,4 +1,4 @@
 # Prox backlog
 
-Hier befinden sich Epics und allgemine Informationen zu dem System Prox.
+Hier befinden sich Epics und allgemeine Informationen zu dem System Prox.
 
